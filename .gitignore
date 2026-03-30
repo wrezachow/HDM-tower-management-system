@@ -215,3 +215,28 @@ app/data/populate_units.py
 #gmail script
 app/gmail_alert.py
 
+# Frontend (Node.js/React)
+web/node_modules/
+web/dist/
+web/.env.local
+web/.eslintcache
+web/coverage/
+web/npm-debug.log*
+web/yarn-debug.log*
+web/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+
+# Database
+tower.db
+*.sqlite
+*.sqlite3
+
